@@ -1,0 +1,37 @@
+# Root analysis options for Gold Investment App
+# This excludes Flutter SDK test directories from analysis
+
+analyzer:
+  exclude:
+    - "flutter/**/*.dart"
+    - "**/test/**/*.dart"
+    - "**/*_test.dart"
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+
+linter:
+  rules:
+    # Enable common Flutter lints
+    avoid_print: true
+    prefer_single_quotes: true
+    prefer_const_constructors: true
+    prefer_const_literals_to_create_immutables: true
+    prefer_final_fields: true
+    prefer_final_locals: true
+    avoid_unnecessary_containers: true
+    avoid_web_libraries_in_flutter: true
+    use_key_in_widget_constructors: true
+    prefer_const_constructors_in_immutables: true
+    prefer_const_declarations: true
+    prefer_expression_function_bodies: true
+    prefer_if_null_operators: true
+    prefer_is_empty: true
+    prefer_is_not_empty: true
+    prefer_null_aware_operators: true
+    prefer_relative_imports: true
+    sort_child_properties_last: true
+    use_build_context_synchronously: true
+    use_decorated_box: true
+    use_full_hex_values_for_flutter_colors: true
+    use_late_for_private_fields_and_variables: true
+    use_super_parameters: true
